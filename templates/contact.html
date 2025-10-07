@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="contact">
+    <h2>Contact Me</h2>
+    <p>Feel free to reach out!</p>
+
+    <div class="contact-info">
+        <div class="contact-item">
+            <img src="{{ url_for('static', filename='phone.png') }}" alt="Phone">
+            <span>0953 552 2105</span>
+        </div>
+        <div class="contact-item">
+            <img src="{{ url_for('static', filename='email.png') }}" alt="Email">
+            <span>aldrinreyeslol694@gmail.com</span>
+        </div>
+        <div class="contact-item">
+            <img src="{{ url_for('static', filename='github.png') }}" alt="GitHub">
+            <a href="https://github.com/DrinQt" target="_blank">github.com/DrinQt</a>
+        </div>
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,63 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="works-section">
+    <div class="works-container">
+        <h2>My Works</h2>
+        <p>Here are some simple Flask applications I made:</p>
+
+        <div class="work-grid">
+
+            <!-- Rectangle -->
+            <div class="work-card">
+                <h3>Area of Rectangle</h3>
+                <form method="POST" action="/works">
+                    <input type="number" name="length" placeholder="Length" step="any" required>
+                    <input type="number" name="width" placeholder="Width" step="any" required>
+                    <button type="submit">Calculate</button>
+                </form>
+                {% if result %}
+                    <p>Result: <strong>{{ result }}</strong></p>
+                {% endif %}
+            </div>
+
+            <!-- Circle -->
+            <div class="work-card">
+                <h3>Area of Circle</h3>
+                <form method="POST" action="/works">
+                    <input type="number" name="radius" placeholder="Radius" step="any" required>
+                    <button type="submit">Calculate</button>
+                </form>
+                {% if result_circle %}
+                    <p>Result: <strong>{{ result_circle }}</strong></p>
+                {% endif %}
+            </div>
+
+            <!-- Triangle -->
+            <div class="work-card">
+                <h3>Area of Triangle</h3>
+                <form method="POST" action="/works">
+                    <input type="number" name="base" placeholder="Base" step="any" required>
+                    <input type="number" name="height" placeholder="Height" step="any" required>
+                    <button type="submit">Calculate</button>
+                </form>
+                {% if result_triangle %}
+                    <p>Result: <strong>{{ result_triangle }}</strong></p>
+                {% endif %}
+            </div>
+
+            <!-- Uppercase Converter -->
+            <div class="work-card">
+                <h3>Uppercase Converter</h3>
+                <form method="POST" action="/works">
+                    <input type="text" name="user_text" placeholder="Enter text" required>
+                    <button type="submit">Convert</button>
+                </form>
+                {% if result_upper %}
+                    <p>Converted Text: <strong>{{ result_upper }}</strong></p>
+                {% endif %}
+            </div>
+
+        </div>
+    </div>
+</section>
+{% endblock %}
